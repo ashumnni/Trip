@@ -1,0 +1,7 @@
+{
+  "name": "WanderWise AI",
+  "description": "An intelligent AI-powered travel companion that helps tourists discover destinations, plan detailed itineraries, and explore the world with real-time grounding.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
